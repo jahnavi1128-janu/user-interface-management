@@ -1,0 +1,7 @@
+.userpro-app {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f4f6f9;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}

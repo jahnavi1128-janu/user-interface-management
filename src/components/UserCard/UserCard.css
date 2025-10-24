@@ -1,0 +1,83 @@
+.userpro-usercard {
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.userpro-usercard:hover {
+  transform: translateY(-2px);
+}
+
+.userpro-user-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.userpro-user-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.userpro-user-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.userpro-user-name {
+  font-weight: 600;
+  font-size: 16px;
+  color: #1e293b;
+}
+
+.userpro-user-role {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.userpro-user-email {
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+.userpro-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.userpro-btn-edit,
+.userpro-btn-delete {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.userpro-btn-edit {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+.userpro-btn-edit:hover {
+  background-color: #1e40af;
+}
+
+.userpro-btn-delete {
+  background-color: #ef4444;
+  color: #fff;
+}
+
+.userpro-btn-delete:hover {
+  background-color: #b91c1c;
+}

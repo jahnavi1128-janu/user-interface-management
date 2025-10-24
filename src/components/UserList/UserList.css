@@ -1,0 +1,31 @@
+.userpro-userlist {
+  padding: 24px;
+  flex: 1;
+}
+
+.userpro-userlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.userpro-userlist-title {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.userpro-add-btn {
+  background-color: #22c55e;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.userpro-add-btn:hover {
+  background-color: #16a34a;
+}
